@@ -192,24 +192,43 @@ ul.task-list li input[type="checkbox"] {
 
 </main> <!-- /main -->
 <script>
+
 // On the Spanish pages, translate the menu and point it at the Spanish pages.
+
 document.addEventListener("DOMContentLoaded", function () {
+
   var map = {
+
     "Home": ["Inicio", "index.html"],
+
     "Publications": ["Publicaciones", "publicaciones.html"],
+
     "CV": ["CV", "../cv-es.pdf"],
+
     "Español": ["English", "../index.html"]
+
   };
+
   document.querySelectorAll(".navbar .nav-link").forEach(function (a) {
+
     var t = a.querySelector(".menu-text");
+
     if (!t) return;
+
     var m = map[t.textContent.trim()];
+
     if (m) { t.textContent = m[0]; a.setAttribute("href", m[1]); }
+
   });
+
   var brand = document.querySelector(".navbar-brand");
+
   if (brand) brand.setAttribute("href", "index.html");
+
 });
+
 </script>
+
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
