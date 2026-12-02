@@ -1,0 +1,24 @@
+---
+title: "Marina Valdora"
+image: ../photo.jpg
+about:
+  template: trestles
+  links:
+    - icon: envelope
+      text: Correo electrónico
+      href: mailto:mvaldora@ic.fcen.uba.ar
+---
+
+Profesora asociada, Instituto de Cálculo,
+Facultad de Ciencias Exactas y Naturales, Universidad de Buenos Aires.
+
+Investigadora adjunta, Consejo Nacional de Investigaciones Científicas y Técnicas.
+
+Directora de la Maestría en Estadística Matemática, Universidad de Buenos Aires.
+
+## Temas de investigación
+Estadística robusta, datos direccionales, datos funcionales, datos composicionales
+
+## Formación
+- Doctora en Ciencias Matemáticas, Universidad de Buenos Aires, 2014
+- Licenciada en Ciencias Matemáticas, Universidad de Buenos Aires, 2005

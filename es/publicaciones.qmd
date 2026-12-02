@@ -1,0 +1,37 @@
+---
+title: "Publicaciones"
+---
+
+```{r}
+#| echo: false
+#| results: asis
+#| message: false
+#| warning: false
+
+library(readxl)
+library(dplyr)
+
+# Same data as the English page (the English CV's publications file)
+pubs <- read_excel("C:/Users/Graciela/Dropbox/ConcursosyCurriculums/cv/cv - english/publicaciones.xlsx") %>%
+  mutate(
+    revista_editorial = sub("\\.$", "", trimws(revista_editorial)),
+    revista_editorial = sub("^In ", "En ", revista_editorial),
+    revista_editorial = ifelse(is.na(paginas), revista_editorial,
+                               paste0(revista_editorial, ", ", paginas))
+  )
+
+show_section <- function(type, heading) {
+  sel <- pubs %>%
+    filter(tolower(tipo) == tolower(type)) %>%
+    arrange(desc(anio))
+  if (nrow(sel) == 0) return(invisible())
+  cat("\n## ", heading, "\n\n", sep = "")
+  cat(paste0("1. ", sel$autores, " (", sel$anio, "). ", sel$titulo, ". *",
+             sel$revista_editorial, "*.\n"), sep = "")
+  cat("\n")
+}
+
+show_section("article", "Artículos en revistas con referato")
+show_section("arXiv", "Preprints")
+show_section("Book", "Capítulos de libros")
+```

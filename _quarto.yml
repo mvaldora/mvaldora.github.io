@@ -1,0 +1,25 @@
+project:
+  type: website
+  resources:
+    - cv.pdf
+    - cv-es.pdf
+
+website:
+  title: "Marina Valdora"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: publications.qmd
+        text: Publications
+      - href: cv.pdf
+        text: CV
+    right:
+      # On the Spanish pages, es/nav-es.html turns this into "English"
+      - href: es/index.qmd
+        text: Español
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css

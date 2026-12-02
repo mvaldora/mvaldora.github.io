@@ -1,0 +1,3 @@
+# Settings for every page in the Spanish folder
+lang: es
+include-after-body: nav-es.html

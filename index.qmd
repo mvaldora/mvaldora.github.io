@@ -1,0 +1,24 @@
+---
+title: "Marina Valdora"
+image: photo.jpg
+about:
+  template: trestles
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:mvaldora@ic.fcen.uba.ar
+---
+
+Associate Professor, Instituto de Cálculo,
+School of Exact and Natural Sciences, University of Buenos Aires.
+
+Adjunct Researcher, National Scientific and Technical Research Council.
+
+Director of the Master's Program in Mathematical Statistics, University of Buenos Aires.
+
+## Research interests
+Robust statistics, Directional data, Functional data, Compositional data
+
+## Education
+- PhD in Mathematics, University of Buenos Aires, 2014
+- Licenciatura in Mathematics, University of Buenos Aires, 2005
